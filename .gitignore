@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+.venv/
+backend/venv/
+
+# Node / React
+node_modules/
+dist/
+build/
+.npm/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project specific temporary files
+*.zip
+temp_frontend/
+extract.py
+restructure.py
+swap.py
+safe_merge.py
